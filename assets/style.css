@@ -1,0 +1,146 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-left .brand {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.navbar-left .active {
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 2px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.category-list {
+  list-style-type: none;
+  padding-left: 0;
+  font-size: 15px;
+}
+
+.category-list li {
+  margin: 5px 0;
+  color: #007bff; /* Warna biru */
+  cursor: pointer;
+}
+
+.category-list ul {
+  list-style-type: none;
+  margin-left: 20px;
+  padding-left: 15px;
+  border-left: 2px solid #eee;
+}
+
+.category-list li:hover {
+  text-decoration: underline;
+}
+
+/* Login Page Style */
+body.login-body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #eef2f5, #dbe3ea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 360px;
+  width: 100%;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  font-size: 24px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.login-card button {
+  width: 100%;
+  background-color: #005ca9;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background-color: #004b8f;
+}
+
+.login-card .forgot {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.login-card .forgot a {
+  color: #005ca9;
+  text-decoration: none;
+}
+
+.login-card .forgot a:hover {
+  text-decoration: underline;
+}
